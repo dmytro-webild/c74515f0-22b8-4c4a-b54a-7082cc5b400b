@@ -78,7 +78,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/closeup-computer-screen-software-developer-typing-programming-language-it-startup-agency-display-concept-system-engineer-writing-source-code-scrolling-text-database-functions-script_482257-33355.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/closeup-computer-screen-software-developer-typing-programming-language-it-startup-agency-display-concept-system-engineer-writing-source-code-scrolling-text-database-functions-script_482257-33355.jpg?_wi=1"
       imageAlt="Dashboard showing widget builder interface"
       mediaAnimation="slide-up"
       avatars={[
@@ -137,7 +137,7 @@ export default function LandingPage() {
       description="Empowering businesses and creators to build stunning, functional widgets effortlessly. We bridge the gap between idea and deployment, making advanced web features accessible to everyone."
       subdescription="Our no-code platform accelerates your digital presence, saving valuable time and resources without compromising on design or functionality. Launch beautiful, interactive widgets faster than ever before."
       icon={Sparkles}
-      imageSrc="http://img.b2bpic.net/free-photo/man-works-with-sound-laptop-early-morning_169016-26471.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/man-works-with-sound-laptop-early-morning_169016-26471.jpg?_wi=1"
       imageAlt="Illustration of diverse team building widgets collaboratively"
       mediaAnimation="blur-reveal"
     />
@@ -196,7 +196,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-computer-screen-software-developer-typing-programming-language-it-startup-agency-display-concept-system-engineer-writing-source-code-scrolling-text-database-functions-script_482257-33355.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/closeup-computer-screen-software-developer-typing-programming-language-it-startup-agency-display-concept-system-engineer-writing-source-code-scrolling-text-database-functions-script_482257-33355.jpg?_wi=2",
           imageAlt: "drag and drop UI builder",
         },
         {
@@ -221,7 +221,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/man-works-with-sound-laptop-early-morning_169016-26471.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/man-works-with-sound-laptop-early-morning_169016-26471.jpg?_wi=2",
           imageAlt: "drag and drop UI builder",
         },
       ]}
